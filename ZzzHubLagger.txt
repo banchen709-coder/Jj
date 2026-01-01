@@ -39,7 +39,7 @@ LeakedLabel.Size = UDim2.new(0, 200, 0, 20)
 LeakedLabel.Font = Enum.Font.GothamBold
 LeakedLabel.TextColor3 = Colors.LeakedText
 LeakedLabel.TextSize = 14
-LeakedLabel.Text = "-LEAKED BY ILLUSION DEV"
+LeakedLabel.Text = ""
 LeakedLabel.TextStrokeTransparency = 0.5
 
 local MainFrame = Instance.new("Frame")
@@ -239,8 +239,8 @@ local function LagEm()
     if lagging then return end
     lagging = true
     
-    LagBtn.Text = "BOMBING..."
-    LagBtn.BackgroundColor3 = Color3.fromRGB(255, 100, 0)
+    LagBtn.Text = "lag em"
+    LagBtn.BackgroundColor1 = Color1.fromRGB(255, 100, 0)
     
     -- [!] FAILED 
     -- [!] FAILED
